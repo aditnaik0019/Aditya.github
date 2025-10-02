@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+    <h1> Aditya Naik</h1>
+      <button class="hamburger-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="nav-links">
+    <button class="close-btn">
+      <img src="https://www.google.com/s2/favicons?domain=google.com" alt="Close Menu">
+    </button>
+    <ul>
+      <li><a href="#home"><span class="icon">🏠</span> Home</a></li>
+      <li><a href="#about"><span class="icon">👤</span> About</a></li>
+      <li><a href="#projects"><span class="icon">📚</span> Projects</a></li>
+      <li><a href="#resume"><span class="icon"> 📩</span> Resume</a></li>
+      <li><a href="#contact"><span class="icon">📞</span> Contact</a></li>
+    </ul>
+  </div>
+
+ <section id="about">
+  <h2>About Me</h2>
+  <div class="about-container">
+    <img src="adityanaik.jpeg" alt="My Profile Photo" class="profile-img">
+    <p>My name is Aditya Naik .
+I am a Electrical and Electronic engineer, passout from Government polytechnic curchorem,cacora Goa. Currently,I am pursuing a Bachelor of Engineering in Electronics and Computer Engineering at Shree Rayeshwar Institute of Engineering and Information Technology (SRIEIT), Goa.
+My hobbies include playing badminton and football, which help me stay active, disciplined, and improve my team spirit. 🚀</p>
+  </div>
+</section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Footstep Power Generation System</h3>
+      <p> We Developed footstep power generation system that harnessed mechanical energy from human
+footsteps and convert it into electrical energy using piezoelectric discs. The generated power can be stored in a battery and used for low-power applications like LEDs or mobile charging. It is an eco-friendly, renewable, and cost-effective solution that can be implemented in public places with heavy foot traffic, contributing to sustainable smart city development.    <a href="#">View Project</a></p>
+    </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+
+  <div class="edu-card">
+    <div class="edu-icon">🎓</div>
+    <div>
+      <h4>2025-2028</h4>
+      <p><strong>Bachelor Degree</strong><br>
+      Shree Rayeshwar Institute of Engineering and Information Technology</p>
+    </div>
+  </div>
+
+  <div class="edu-card">
+    <div class="edu-icon">🎓</div>
+    <div>
+      <h4>2022-2025</h4>
+      <p><strong>Diploma</strong><br>
+      Government Polytechnic Curchorem</p>
+    </div>
+</div>
+
+<div class="edu-card">
+    <div class="edu-icon">🎓</div>
+    <div>
+      <h4>2021-2022</h4>
+      <p><strong>School</strong><br>
+      Shree Mahalaxmi English High School</p>
+    </div>
+  </div>
+</section>
+
+  <section id="resume">
+    <h2>Resume</h2>
+    <p>Download my resume: <a href="Aditya_Naik_Resume.pdf" download>Click Here</a></p>
+  </section>
+
+  <section id="contact">
+  <h2>Contact Details</h2>
+  <div class="contact-card">
+    <span class="contact-icon">📧</span>
+    <a href="mailto:adityanaik0013@gmail.com">adityanaik0013@gmail.com</a>
+  </div>
+
+  <div class="contact-card">
+    <span class="contact-icon">📞</span>
+    <a href="tel:+919226440224">+91 92264 40224</a>
+  </div>
+</section>
+</body>
+
+  <footer>
+    <p>&copy; 2025 My Portfolio | Built with ❤️</p>
+  </footer>
+
+  <script>
+    const hamburgerMenu = document.querySelector('.hamburger-menu');
+    const navLinks = document.querySelector('.nav-links');
+    const closeBtn = document.querySelector('.close-btn');
+
+    hamburgerMenu.addEventListener('click', () => {
+      navLinks.classList.add('active');
+    });
+
+    closeBtn.addEventListener('click', () => {
+      navLinks.classList.remove('active');
+    });
+
+  </script>
+</body>
+</html>

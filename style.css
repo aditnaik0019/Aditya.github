@@ -1,0 +1,287 @@
+/* About Me Section */
+.about-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;   /* Makes it circular */
+  border: 3px solid #64ffda;  /* Aqua border */
+  margin-bottom: 20px;
+  object-fit: cover;    /* Keeps image neat */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #0a192f; /* Dark navy blue */
+  color: #e6f1ff;      /* Light text for contrast */
+}
+
+/* Header */
+header {
+  background: #112240; /* Slightly lighter dark blue */
+  color: #64ffda;      /* Aqua/green accent */
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+}
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 {
+  color: #64ffda;
+}
+
+/* --- New Side Menu Styles --- */
+
+.hamburger-menu {
+  display: block;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 10;
+}
+
+.hamburger-menu .bar {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: #e6f1ff;
+  margin: 5px 0;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-links {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: 300px; /* Adjust as needed */
+  background: #112240;
+  padding: 20px;
+  box-shadow: -5px 0 15px rgba(0, 0, 0, 0.4);
+  transform: translateX(100%); /* Hides the menu off-screen */
+  transition: transform 0.3s ease-in-out;
+  z-index: 20;
+}
+
+.nav-links.active {
+  transform: translateX(0); /* Slides the menu into view */
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: #e6f1ff;
+  font-size: 30px;
+  cursor: pointer;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+.close-btn img {
+  filter: invert(1);
+  width: 20px;
+}
+
+.nav-links ul {
+  list-style: none;
+  padding: 80px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.nav-links li a {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  color: #e6f1ff;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 10px 20px;
+  border-radius: 30px;
+  border: 1px solid #e6f1ff;
+  transition: background 0.3s, border-color 0.3s, color 0.3s;
+}
+
+.nav-links li a:hover {
+  background: #e6f1ff;
+  color: #112240;
+}
+
+.nav-links .icon {
+  font-size: 24px;
+  margin-right: 15px;
+}
+/* This is a simple fix for the Light button for now, as light/dark mode requires more JavaScript */
+.nav-links li a[href="#light"] {
+    display: none;
+}
+/* --- End of New Side Menu Styles --- */
+
+
+/* Section Styles */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+h2 {
+  color: #64ffda;
+  margin-bottom: 20px;
+}
+
+/* Projects */
+.project {
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #233554;
+  background: #112240;
+  border-radius: 8px;
+  max-width: 600px;
+  text-align: left;
+}
+
+.project h3 {
+  color: #64ffda;
+}
+
+/* Education Section */
+#education {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.edu-card {
+  display: flex;
+  align-items: center;
+  background: #112240;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 600px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  transition: transform 0.2s;
+}
+
+.edu-card:hover {
+  transform: translateY(-5px);
+}
+
+.edu-icon {
+  font-size: 32px;
+  background: #00aaff;
+  color: white;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+}
+
+/* Resume */
+#resume a {
+  color: #64ffda;
+  text-decoration: none;
+  border-bottom: 1px dashed #64ffda;
+}
+
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+  margin: 0 auto;
+  gap: 12px;
+
+}
+
+form input, form textarea {
+  padding: 12px;
+  border: 1px solid #233554;
+  border-radius: 5px;
+  background: #0a192f;
+  color: #e6f1ff;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+  color: #8892b0;
+}
+
+form button {
+  padding: 12px;
+  background: #64ffda;
+  color: #0a192f;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+form button:hover {
+  background: #52e0c4;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #112240;
+  color: #8892b0;
+  font-size: 14px;
+}
+/* Contact Section */
+#contact {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #112240;
+  border-radius: 12px;
+  padding: 15px 20px;
+  margin: 15px auto;
+  max-width: 400px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.contact-icon {
+  font-size: 24px;
+  margin-right: 12px;
+  color: #64ffda;
+}
+
+#contact a {
+  color: #e6f1ff;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+#contact a:hover {
+  color: #64ffda;
+}
